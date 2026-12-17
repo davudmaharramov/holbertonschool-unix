@@ -1,4 +1,0 @@
-mkdir /root/test1
-cd root/test1
-pwd
-cd
